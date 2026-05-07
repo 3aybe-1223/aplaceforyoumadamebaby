@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A Place For You</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="stars"></div>
+
+  <audio id="bgMusic" loop>
+    <source src="music.mp3" type="audio/mpeg">
+  </audio>
+
+  <div class="container">
+
+    <div class="hero">
+      <h1>A Place For You miMargarette 💗</h1>
+      <p>
+        For every version of you.<br>
+        The happy you, the tired you, the overthinking you.<br>
+
+        You never have to face those alone babyy.<br>                
+
+        "PADABA TAKA"💗
+      </p>
+
+      <button id="musicBtn">🎵Play Music💗</button>
+    </div>
+
+    <div class="cards">
+
+      <div class="card" onclick="openMessage('overthinking')">
+        <h2>🤔When you're overthinking😵‍💫</h2>
+      </div>
+
+      <div class="card" onclick="openMessage('missme')">
+        <h2>😩When you miss me Madame Baby💞</h2>
+      </div>
+
+      <div class="card" onclick="openMessage('unloved')">
+        <h2>💞When you feel lonely💞</h2>
+      </div>
+
+      <div class="card" onclick="openMessage('happy')">
+        <h2>☺️When you're happy🌸</h2>
+      </div>
+
+      <div class="card" onclick="openMessage('sleep')">
+        <h2>Read this before sleeping Babe!🤍</h2>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="popup" id="popup">
+    <div class="popup-content">
+      <span class="close" onclick="closeMessage()">&times;</span>
+      <h2 id="popupTitle"></h2>
+      <p id="popupText"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
